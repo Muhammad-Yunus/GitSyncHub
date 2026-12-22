@@ -1,0 +1,6 @@
+{
+  "name": "GitSync Hub",
+  "description": "Local bidirectional GitHub and GitLab mirroring studio with encrypted PAT storage, live CI/CD analytics, and real-time sync engine.",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
