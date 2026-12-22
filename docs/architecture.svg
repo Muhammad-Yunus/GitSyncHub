@@ -1,0 +1,221 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1200 620" width="1200" height="620" role="img" aria-label="GitSync Hub System Architecture">
+  <defs>
+    <linearGradient id="bg" x1="0%" y1="0%" x2="100%" y2="100%">
+      <stop offset="0%" stop-color="#f8fbff" />
+      <stop offset="50%" stop-color="#f1f5ff" />
+      <stop offset="100%" stop-color="#fdf4ff" />
+    </linearGradient>
+    <linearGradient id="accent-bar" x1="0%" y1="0%" x2="100%" y2="0%">
+      <stop offset="0%" stop-color="#4f46e5" />
+      <stop offset="50%" stop-color="#c026d3" />
+      <stop offset="100%" stop-color="#f97316" />
+    </linearGradient>
+    <linearGradient id="client-hdr" x1="0%" y1="0%" x2="100%" y2="0%">
+      <stop offset="0%" stop-color="#4f46e5" />
+      <stop offset="100%" stop-color="#6366f1" />
+    </linearGradient>
+    <linearGradient id="server-hdr" x1="0%" y1="0%" x2="100%" y2="0%">
+      <stop offset="0%" stop-color="#7c3aed" />
+      <stop offset="100%" stop-color="#a855f7" />
+    </linearGradient>
+    <linearGradient id="engine-hdr" x1="0%" y1="0%" x2="100%" y2="0%">
+      <stop offset="0%" stop-color="#c026d3" />
+      <stop offset="100%" stop-color="#ec4899" />
+    </linearGradient>
+    <linearGradient id="ext-hdr" x1="0%" y1="0%" x2="100%" y2="0%">
+      <stop offset="0%" stop-color="#ea580c" />
+      <stop offset="100%" stop-color="#f97316" />
+    </linearGradient>
+    <filter id="card-shadow" x="-10%" y="-10%" width="120%" height="125%">
+      <feDropShadow dx="0" dy="6" stdDeviation="10" flood-color="#1e293b" flood-opacity="0.08" />
+    </filter>
+    <marker id="arrow-indigo" viewBox="0 0 10 10" refX="8" refY="5" markerWidth="6" markerHeight="6" orient="auto-start-reverse">
+      <path d="M 0 1 L 10 5 L 0 9 z" fill="#4f46e5" />
+    </marker>
+    <marker id="arrow-violet" viewBox="0 0 10 10" refX="8" refY="5" markerWidth="6" markerHeight="6" orient="auto-start-reverse">
+      <path d="M 0 1 L 10 5 L 0 9 z" fill="#9333ea" />
+    </marker>
+    <marker id="arrow-orange" viewBox="0 0 10 10" refX="8" refY="5" markerWidth="6" markerHeight="6" orient="auto-start-reverse">
+      <path d="M 0 1 L 10 5 L 0 9 z" fill="#ea580c" />
+    </marker>
+    <marker id="arrow-slate" viewBox="0 0 10 10" refX="8" refY="5" markerWidth="6" markerHeight="6" orient="auto-start-reverse">
+      <path d="M 0 1 L 10 5 L 0 9 z" fill="#64748b" />
+    </marker>
+  </defs>
+
+  <style>
+    .title { font: 700 22px system-ui, -apple-system, 'Segoe UI', sans-serif; fill: #0f172a; }
+    .subtitle { font: 400 13px system-ui, -apple-system, 'Segoe UI', sans-serif; fill: #475569; }
+    .col-hdr { font: 700 12.5px system-ui, -apple-system, 'Segoe UI', sans-serif; fill: #ffffff; letter-spacing: 0.4px; }
+    .node-title { font: 700 13px system-ui, -apple-system, 'Segoe UI', sans-serif; fill: #0f172a; }
+    .node-sub { font: 400 11px system-ui, -apple-system, 'Segoe UI', sans-serif; fill: #475569; }
+    .node-mono { font: 500 10.2px ui-monospace, SFMono-Regular, Menlo, monospace; fill: #334155; }
+    .edge-lbl { font: 600 10px ui-monospace, SFMono-Regular, Menlo, monospace; fill: #475569; }
+    .pill-txt { font: 600 10px system-ui, -apple-system, 'Segoe UI', sans-serif; fill: #334155; }
+  </style>
+
+  <!-- Outer Frame -->
+  <rect x="0" y="0" width="1200" height="620" rx="22" fill="url(#bg)" stroke="#cbd5e1" stroke-width="1.5" />
+  <rect x="0" y="0" width="1200" height="6" rx="3" fill="url(#accent-bar)" />
+
+  <!-- Header -->
+  <text x="40" y="48" class="title">GitSync Hub — System Architecture</text>
+  <text x="40" y="68" class="subtitle">Local-first bidirectional mirroring studio • Express + SQLite (WAL) + Encrypted PAT Vault + Safe Git &amp; ZIP Engines</text>
+
+  <!-- Security ribbon badge -->
+  <rect x="920" y="32" width="240" height="32" rx="16" fill="#ecfdf5" stroke="#a7f3d0" stroke-width="1.2" />
+  <circle cx="940" cy="48" r="5" fill="#10b981" />
+  <text x="954" y="52" class="pill-txt" style="fill:#065f46">Localhost Bound · AES-256-GCM</text>
+
+  <!-- Column 1: Browser UI -->
+  <g filter="url(#card-shadow)">
+    <rect x="38" y="100" width="236" height="444" rx="16" fill="#ffffff" stroke="#e2e8f0" stroke-width="1.2" />
+    <path d="M 38 116 a 16 16 0 0 1 16 -16 h 204 a 16 16 0 0 1 16 16 v 24 h -236 z" fill="url(#client-hdr)" />
+    <text x="156" y="125" text-anchor="middle" class="col-hdr">CLIENT LAYER · REACT 19</text>
+  </g>
+
+  <g>
+    <rect x="56" y="158" width="200" height="84" rx="10" fill="#f8fafc" stroke="#e2e8f0" />
+    <text x="70" y="180" class="node-title">Overview &amp; Visualizer</text>
+    <text x="70" y="198" class="node-sub">Infinity SVG conduit &amp; status</text>
+    <text x="70" y="214" class="node-sub">Recharts CI/CD &amp; repo stats</text>
+    <text x="70" y="230" class="node-mono">DashboardView.tsx</text>
+
+    <rect x="56" y="256" width="200" height="84" rx="10" fill="#f8fafc" stroke="#e2e8f0" />
+    <text x="70" y="278" class="node-title">Repos &amp; Mirror Mapping</text>
+    <text x="70" y="296" class="node-sub">Pair, Ignore, Empty badge</text>
+    <text x="70" y="312" class="node-sub">Verified owner/repo delete</text>
+    <text x="70" y="328" class="node-mono">RepositoriesView.tsx</text>
+
+    <rect x="56" y="354" width="200" height="84" rx="10" fill="#f8fafc" stroke="#e2e8f0" />
+    <text x="70" y="376" class="node-title">ZIP Imports &amp; Pipelines</text>
+    <text x="70" y="394" class="node-sub">Diff preview, manual push</text>
+    <text x="70" y="410" class="node-sub">Exclude rules &amp; auto-delete</text>
+    <text x="70" y="426" class="node-mono">ZipImportsView.tsx</text>
+
+    <rect x="56" y="452" width="200" height="74" rx="10" fill="#f8fafc" stroke="#e2e8f0" />
+    <text x="70" y="474" class="node-title">Logs, Settings &amp; Alerts</text>
+    <text x="70" y="492" class="node-sub">PAT setup · Web Notifications</text>
+    <text x="70" y="508" class="node-mono">src/api.ts · Tailwind v4</text>
+  </g>
+
+  <!-- Column 2: Express Server & Security -->
+  <g filter="url(#card-shadow)">
+    <rect x="330" y="100" width="244" height="444" rx="16" fill="#ffffff" stroke="#e2e8f0" stroke-width="1.2" />
+    <path d="M 330 116 a 16 16 0 0 1 16 -16 h 212 a 16 16 0 0 1 16 16 v 24 h -244 z" fill="url(#server-hdr)" />
+    <text x="452" y="125" text-anchor="middle" class="col-hdr">API &amp; SECURITY · EXPRESS</text>
+  </g>
+
+  <g>
+    <rect x="348" y="158" width="208" height="90" rx="10" fill="#faf5ff" stroke="#e9d5ff" />
+    <text x="362" y="180" class="node-title">REST Router &amp; Guards</text>
+    <text x="362" y="198" class="node-sub">Same-origin CSRF protection</text>
+    <text x="362" y="214" class="node-sub">Zod schemas &amp; SSRF host check</text>
+    <text x="362" y="232" class="node-mono">server.ts · validators.ts</text>
+
+    <rect x="348" y="262" width="208" height="96" rx="10" fill="#faf5ff" stroke="#e9d5ff" />
+    <text x="362" y="284" class="node-title">Encrypted PAT Vault</text>
+    <text x="362" y="302" class="node-sub">AES-256-GCM at rest</text>
+    <text x="362" y="318" class="node-sub">ENCRYPTION_KEY or .master.key</text>
+    <text x="362" y="334" class="node-sub">Tokens never returned to UI</text>
+    <text x="362" y="348" class="node-mono">crypto.ts · credentialsStore.ts</text>
+
+    <rect x="348" y="372" width="208" height="76" rx="10" fill="#f8fafc" stroke="#e2e8f0" />
+    <text x="362" y="394" class="node-title">Repo Lock &amp; Sanitizer</text>
+    <text x="362" y="412" class="node-sub">Per-repo mutex (HTTP 409)</text>
+    <text x="362" y="428" class="node-mono">sanitizeLog() · redact secrets</text>
+
+    <rect x="348" y="462" width="208" height="64" rx="10" fill="#f8fafc" stroke="#e2e8f0" />
+    <text x="362" y="484" class="node-title">API Clients</text>
+    <text x="362" y="502" class="node-sub">GitHub REST &amp; GitLab API v4</text>
+    <text x="362" y="516" class="node-mono">server/gitClients.ts</text>
+  </g>
+
+  <!-- Column 3: Core Engines & Persistence -->
+  <g filter="url(#card-shadow)">
+    <rect x="630" y="100" width="250" height="444" rx="16" fill="#ffffff" stroke="#e2e8f0" stroke-width="1.2" />
+    <path d="M 630 116 a 16 16 0 0 1 16 -16 h 218 a 16 16 0 0 1 16 16 v 24 h -250 z" fill="url(#engine-hdr)" />
+    <text x="755" y="125" text-anchor="middle" class="col-hdr">ENGINES &amp; LOCAL STORAGE</text>
+  </g>
+
+  <g>
+    <rect x="648" y="158" width="214" height="90" rx="10" fill="#fdf2f8" stroke="#fbcfe8" />
+    <text x="662" y="180" class="node-title">Git Sync Engine</text>
+    <text x="662" y="198" class="node-sub">Bidirectional / GH→GL / GL→GH</text>
+    <text x="662" y="214" class="node-sub">Scheduler · Conflict detection</text>
+    <text x="662" y="232" class="node-mono">server/syncEngine.ts</text>
+
+    <rect x="648" y="262" width="214" height="96" rx="10" fill="#fdf2f8" stroke="#fbcfe8" />
+    <text x="662" y="284" class="node-title">ZIP Import Engine</text>
+    <text x="662" y="302" class="node-sub">Safe extract + exclude rules</text>
+    <text x="662" y="318" class="node-sub">Deterministic commit msg</text>
+    <text x="662" y="334" class="node-sub">Auto-delete ZIP after push</text>
+    <text x="662" y="348" class="node-mono">server/zipEngine.ts · adm-zip</text>
+
+    <rect x="648" y="372" width="214" height="76" rx="10" fill="#f8fafc" stroke="#e2e8f0" />
+    <text x="662" y="394" class="node-title">SQLite (WAL) + Drizzle</text>
+    <text x="662" y="412" class="node-sub">Repos, logs, runs, zip_imports</text>
+    <text x="662" y="428" class="node-mono">./data/gitsync.db</text>
+
+    <rect x="648" y="462" width="214" height="64" rx="10" fill="#f8fafc" stroke="#e2e8f0" />
+    <text x="662" y="484" class="node-title">Local Bare Mirrors</text>
+    <text x="662" y="502" class="node-sub">Confined path + git execFile</text>
+    <text x="662" y="516" class="node-mono">./data/mirrors/*.git</text>
+  </g>
+
+  <!-- Column 4: External Hosts & Filesystem -->
+  <g filter="url(#card-shadow)">
+    <rect x="936" y="100" width="226" height="444" rx="16" fill="#ffffff" stroke="#e2e8f0" stroke-width="1.2" />
+    <path d="M 936 116 a 16 16 0 0 1 16 -16 h 194 a 16 16 0 0 1 16 16 v 24 h -226 z" fill="url(#ext-hdr)" />
+    <text x="1049" y="125" text-anchor="middle" class="col-hdr">EXTERNAL &amp; LOCAL IO</text>
+  </g>
+
+  <g>
+    <rect x="954" y="168" width="190" height="104" rx="10" fill="#f8fafc" stroke="#cbd5e1" />
+    <circle cx="974" cy="192" r="9" fill="#0f172a" />
+    <text x="990" y="196" class="node-title">GitHub</text>
+    <text x="968" y="218" class="node-sub">REST API &amp; Git HTTPS</text>
+    <text x="968" y="234" class="node-sub">Actions Runs · Mirror · Delete</text>
+    <text x="968" y="254" class="node-mono">api.github.com</text>
+
+    <rect x="954" y="288" width="190" height="104" rx="10" fill="#fff7ed" stroke="#fed7aa" />
+    <polygon points="974,304 983,320 965,320" fill="#ea580c" />
+    <text x="990" y="317" class="node-title">GitLab</text>
+    <text x="968" y="339" class="node-sub">REST API v4 &amp; Git HTTPS</text>
+    <text x="968" y="355" class="node-sub">CI/CD Pipelines · Self-hosted</text>
+    <text x="968" y="375" class="node-mono">gitlab.com/api/v4</text>
+
+    <rect x="954" y="408" width="190" height="104" rx="10" fill="#eff6ff" stroke="#bfdbfe" />
+    <rect x="966" y="424" width="16" height="13" rx="3" fill="#2563eb" />
+    <text x="990" y="435" class="node-title">Local ZIP Exports</text>
+    <text x="968" y="457" class="node-sub">AI Studio version exports</text>
+    <text x="968" y="473" class="node-sub">Watched &amp; cleaned post-push</text>
+    <text x="968" y="493" class="node-mono">~/Downloads/*.zip</text>
+  </g>
+
+  <!-- Connecting Arrows -->
+  <!-- UI <-> Express -->
+  <line x1="274" y1="296" x2="328" y2="296" stroke="#4f46e5" stroke-width="2" marker-start="url(#arrow-indigo)" marker-end="url(#arrow-indigo)" />
+  <text x="301" y="286" text-anchor="middle" class="edge-lbl">JSON /api/*</text>
+
+  <!-- Express <-> Engines -->
+  <line x1="574" y1="205" x2="628" y2="205" stroke="#9333ea" stroke-width="2" marker-start="url(#arrow-violet)" marker-end="url(#arrow-violet)" />
+  <text x="601" y="195" text-anchor="middle" class="edge-lbl">Invoke</text>
+
+  <line x1="574" y1="410" x2="628" y2="410" stroke="#64748b" stroke-width="2" marker-start="url(#arrow-slate)" marker-end="url(#arrow-slate)" />
+  <text x="601" y="400" text-anchor="middle" class="edge-lbl">Drizzle</text>
+
+  <!-- Engines <-> External -->
+  <line x1="880" y1="215" x2="952" y2="215" stroke="#ea580c" stroke-width="2" marker-start="url(#arrow-orange)" marker-end="url(#arrow-orange)" />
+  <text x="916" y="205" text-anchor="middle" class="edge-lbl">Git / API</text>
+
+  <line x1="880" y1="335" x2="952" y2="335" stroke="#ea580c" stroke-width="2" marker-start="url(#arrow-orange)" marker-end="url(#arrow-orange)" />
+  <text x="916" y="325" text-anchor="middle" class="edge-lbl">Git / API</text>
+
+  <line x1="880" y1="460" x2="952" y2="460" stroke="#4f46e5" stroke-width="2" marker-start="url(#arrow-indigo)" marker-end="url(#arrow-indigo)" />
+  <text x="916" y="450" text-anchor="middle" class="edge-lbl">fs watch</text>
+
+  <!-- Footer legend -->
+  <text x="40" y="582" class="node-sub">Note: No third-party cloud database or AI commit API is used. All PAT credentials, SQLite records, and bare Git mirrors stay strictly on the local machine inside ./data/.</text>
+  <text x="1160" y="582" text-anchor="end" class="node-mono">GitSync Hub · v1</text>
+</svg>
